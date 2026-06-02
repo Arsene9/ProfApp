@@ -1,0 +1,251 @@
+
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:columnCount="1" >
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" >
+
+        <RelativeLayout
+            android:layout_width="fill_parent"
+            android:layout_height="897dp"
+            android:background="@color/black"
+            android:paddingBottom="@dimen/activity_vertical_margin"
+            android:paddingLeft="@dimen/activity_horizontal_margin"
+            android:paddingRight="@dimen/activity_horizontal_margin"
+            android:paddingTop="@dimen/activity_vertical_margin" >
+
+<!-- 			android:scrollbars="vertical" -->
+<!-- 			tools:context="com.example.autopilotbicycle.MainActivity" > -->
+			
+			<EditText
+			    android:id="@+id/K1EditText"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignParentRight="true"
+			    android:layout_below="@+id/GainTextView"
+			    android:layout_marginRight="76dp"
+			    android:ems="5"
+			    android:inputType="numberSigned|numberDecimal"
+			    android:text="@string/K1_value"
+			    android:textColor="@color/white"
+			    android:textColorHint="@color/white"
+			    android:textSize="@dimen/Unit_size"
+			    tools:ignore="LabelFor" >
+			
+			<requestFocus />
+			</EditText>
+			
+			<EditText
+			    android:id="@+id/K2EditText"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignLeft="@+id/K1EditText"
+			    android:layout_below="@+id/K1EditText"
+			    android:layout_marginTop="31dp"
+			    android:ems="5"
+			    android:inputType="numberSigned|numberDecimal"
+			    android:text="@string/K2_value"
+			    android:textColor="@color/white"
+			    android:textColorHint="@color/white"
+			    android:textSize="@dimen/Unit_size"
+			    tools:ignore="LabelFor" />
+			
+			<EditText
+			    android:id="@+id/K3EditText"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignLeft="@+id/K2EditText"
+			    android:layout_below="@+id/K2EditText"
+			    android:layout_marginTop="31dp"
+			    android:ems="5"
+			    android:inputType="numberSigned|numberDecimal"
+			    android:text="@string/K3_value"
+			    android:textColor="@color/white"
+			    android:textColorHint="@color/white"
+			    android:textSize="@dimen/Unit_size"
+			    tools:ignore="LabelFor" />
+			
+			<EditText
+			    android:id="@+id/K4EditText"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignLeft="@+id/K3EditText"
+			    android:layout_below="@+id/K3EditText"
+			    android:layout_marginTop="31dp"
+			    android:ems="5"
+			    android:inputType="numberSigned|numberDecimal"
+			    android:text="@string/K4_value"
+			    android:textColor="@color/white"
+			    android:textColorHint="@color/white"
+			    android:textSize="@dimen/Unit_size"
+			    tools:ignore="LabelFor" />
+			
+			<TextView
+			    android:id="@+id/VelocityTextView"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignLeft="@+id/GainTextView"
+			    android:layout_below="@+id/K4TextView"
+			    android:layout_marginTop="@dimen/mytop"
+			    android:text="@string/Velocity_text"
+			    android:textColor="@color/white"
+			    android:textSize="@dimen/Name_size" />
+			
+			<EditText
+			    android:id="@+id/VelocityEditText"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignLeft="@+id/K4EditText"
+			    android:layout_below="@+id/VelocityTextView"
+			    android:layout_marginTop="@dimen/mytop"
+			    android:ems="5"
+			    android:inputType="numberDecimal"
+			    android:text="@string/Velocity_value"
+			    android:textColor="@color/white"
+			    android:textColorHint="@color/white"
+			    android:textSize="@dimen/Unit_size"
+			    tools:ignore="LabelFor" />
+			
+			<TextView
+			    android:id="@+id/VelocityUnitTextView"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignBaseline="@+id/VelocityEditText"
+			    android:layout_alignBottom="@+id/VelocityEditText"
+			    android:layout_toRightOf="@+id/VelocityEditText"
+			    android:text="@string/Velocity_unit_text"
+			    android:textColor="@color/white"
+			    android:textSize="@dimen/Unit_size" />
+			
+			<TextView
+			    android:id="@+id/SampleTimeTextView"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignLeft="@+id/VelocityTextView"
+			    android:layout_below="@+id/VelocityEditText"
+			    android:layout_marginTop="@dimen/mytop"
+			    android:text="@string/Sample_Time_text"
+			    android:textColor="@color/white"
+			    android:textSize="@dimen/Name_size" />
+			
+			<TextView
+			    android:id="@+id/SampleUniteTextView"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignBaseline="@+id/SampleValueEditText"
+			    android:layout_alignBottom="@+id/SampleValueEditText"
+			    android:layout_alignLeft="@+id/VelocityUnitTextView"
+			    android:text="@string/Sample_Time_unit_text"
+			    android:textColor="@color/white"
+			    android:textSize="@dimen/Unit_size" />
+			
+			<TextView
+			    android:id="@+id/K2TextView"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignLeft="@+id/K1TextView"
+			    android:layout_alignTop="@+id/K2EditText"
+			    android:text="@string/K2_text"
+			    android:textColor="@color/white"
+			    android:textSize="@dimen/Unit_size" />
+			
+			<TextView
+			    android:id="@+id/K3TextView"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignLeft="@+id/K2TextView"
+			    android:layout_alignTop="@+id/K3EditText"
+			    android:text="@string/K3_text"
+			    android:textColor="@color/white"
+			    android:textSize="@dimen/Unit_size" />
+			
+			<EditText
+			    android:id="@+id/SampleValueEditText"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignLeft="@+id/VelocityEditText"
+			    android:layout_below="@+id/SampleTimeTextView"
+			    android:layout_marginTop="32dp"
+			    android:ems="5"
+			    android:inputType="numberDecimal"
+			    android:text="@string/Sample_Time_value"
+			    android:textColor="@color/white"
+			    android:textSize="@dimen/Unit_size"
+			    tools:ignore="LabelFor" />
+
+			<TextView
+			    android:id="@+id/K1TextView"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_below="@+id/GainTextView"
+			    android:layout_toLeftOf="@+id/K1EditText"
+			    android:text="@string/K1_text"
+			    android:textColor="@color/white"
+			    android:textSize="@dimen/Unit_size" />
+
+			<TextView
+			    android:id="@+id/GainTextView"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignParentLeft="true"
+			    android:layout_alignParentTop="true"
+			    android:layout_marginLeft="37dp"
+			    android:layout_marginTop="40dp"
+			    android:text="@string/Gain_text"
+			    android:textColor="@color/white"
+			    android:textSize="@dimen/Name_size" />
+
+			<TextView
+			    android:id="@+id/K4TextView"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignLeft="@+id/K3TextView"
+			    android:layout_alignTop="@+id/K4EditText"
+			    android:text="@string/K4_text"
+			    android:textColor="@color/white"
+			    android:textSize="@dimen/Unit_size" />
+
+			<Button
+			    android:id="@+id/StopButton"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignParentBottom="true"
+			    android:layout_alignParentRight="true"
+			    android:background="@color/Boston_University_red"
+			    android:minHeight="75dp"
+			    android:minWidth="180dp"
+			    android:text="@string/Stop_button_text"
+			    android:textSize="@dimen/Unit_size" />
+
+			<Button
+			    android:id="@+id/StartButton"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignParentBottom="true"
+			    android:layout_alignParentLeft="true"
+			    android:background="@color/android_green"
+			    android:minHeight="75dp"
+			    android:minWidth="180dp"
+			    android:text="@string/Start_button_text"
+			    android:textSize="@dimen/Unit_size" />
+
+			<Button
+			    android:id="@+id/AbortButton"
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_alignParentBottom="true"
+			    android:layout_centerHorizontal="true"
+			    android:background="@color/charcoal"
+			    android:minHeight="75dp"
+			    android:minWidth="180dp"
+			    android:text="@string/Abort_button_text"
+			    android:textSize="@dimen/Unit_size" />
+		
+		</RelativeLayout>
+    </ScrollView>
+
+</GridLayout>
